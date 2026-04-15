@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Encabezado negro */
+.header {
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+    padding: 50px 0; /* más espacio */
+}
+
+.header h1 {
+    font-size: 48px; /* título grande */
+    margin: 0;
+    font-weight: bold;
+}
+
+/* Contenedor de tarjetas */
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px 20px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+    width: 250px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.card h2 {
+    font-size: 20px;
+    margin: 10px 0;
+    color: #333;
+}
+
+.card p {
+    font-size: 14px;
+    color: #666;
+}
+
+/* Pie de página morado */
+.footer {
+    background-color: #6a1b9a;
+    color: #fff;
+    text-align: center;
+    padding: 50px 0; /* más espacio */
+}
+
+.footer h2 {
+    font-size: 42px; /* título grande */
+    margin: 0;
+    color: orange;
+    font-weight: bold;
+}
+
+.footer p {
+    font-size: 24px; /* subtítulo grande */
+    margin: 10px 0 0;
+}

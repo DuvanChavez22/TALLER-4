@@ -1,0 +1,108 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #e9e3d9;
+}
+
+.container {
+    text-align: center;
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h1 {
+    color: #3a3a3a;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* títulos y números a la izquierda */
+    justify-content: flex-start;
+    height: 180px;
+    padding: 10px;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card-title {
+    font-weight: bold;
+    font-size: 14px;
+    color: #333;
+    margin: 5px 0 2px 0;
+    text-align: left;
+    width: 100%;
+}
+
+.card-count {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 8px;
+    text-align: left;
+    width: 100%;
+}
+
+.card img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+
+.grid .card:nth-child(2),
+.grid .card:nth-child(4),
+.grid .card:nth-child(6),
+.grid .card:nth-child(8),
+.grid .card:nth-child(10),
+.grid .card:nth-child(12) {
+    margin-top: 20px;
+}
+
+.brands {
+    margin-top: 40px;
+    font-size: 14px;
+    color: #777;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.btn {
+    margin-top: 20px;
+    background-color: #ffd400;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 14px;
+}
+
+.btn:hover {
+    background-color: #ffcc00;
+}
